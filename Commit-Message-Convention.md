@@ -46,7 +46,7 @@ http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 ***
 Finished, fixed or delivered stories should be listed on a separate line in the footer prefixed with "Finishes", "Fixes" , or "Delivers" keyword like this:
 ```
-[(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]
+[(Finishes|Fixes|Delivers) #GITHUB_ISSUE_ID]
 ```
 * Bugs: [Fixes]
 * Chores: [Finishes]
@@ -58,5 +58,5 @@ Finished, fixed or delivered stories should be listed on a separate line in the 
 feat(models): setup database models
 - add model file for the rating table
 - add model file for the average rating table
-[Delivers #166172464]
+[Delivers #05]
 ```
